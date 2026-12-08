@@ -1,0 +1,253 @@
+{
+  "trained_at": "2026-11-30T17:16:10.874680+00:00",
+  "dataset_rows": 2400,
+  "train_rows": 1920,
+  "test_rows": 480,
+  "disclaimer": "Models are trained on synthetic academic data to demonstrate software functionality. They do not represent real-world submarine structural performance or physical safety guarantees.",
+  "classifiers": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.8625,
+      "precision_weighted": 0.8644,
+      "recall_weighted": 0.8625,
+      "f1_weighted": 0.8629,
+      "confusion_matrix": [
+        [
+          68,
+          13,
+          0
+        ],
+        [
+          10,
+          180,
+          17
+        ],
+        [
+          0,
+          26,
+          166
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "report": {
+        "Low": {
+          "precision": 0.8717948717948718,
+          "recall": 0.8395061728395061,
+          "f1-score": 0.8553459119496856,
+          "support": 81.0
+        },
+        "Medium": {
+          "precision": 0.821917808219178,
+          "recall": 0.8695652173913043,
+          "f1-score": 0.8450704225352113,
+          "support": 207.0
+        },
+        "High": {
+          "precision": 0.907103825136612,
+          "recall": 0.8645833333333334,
+          "f1-score": 0.8853333333333333,
+          "support": 192.0
+        },
+        "accuracy": 0.8625,
+        "macro avg": {
+          "precision": 0.8669388350502206,
+          "recall": 0.8578849078547147,
+          "f1-score": 0.86191655593941,
+          "support": 480.0
+        },
+        "weighted avg": {
+          "precision": 0.8644089694645499,
+          "recall": 0.8625,
+          "f1-score": 0.8629095756931525,
+          "support": 480.0
+        }
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8979,
+      "precision_weighted": 0.8999,
+      "recall_weighted": 0.8979,
+      "f1_weighted": 0.898,
+      "confusion_matrix": [
+        [
+          77,
+          4,
+          0
+        ],
+        [
+          16,
+          178,
+          13
+        ],
+        [
+          0,
+          16,
+          176
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "report": {
+        "Low": {
+          "precision": 0.8279569892473119,
+          "recall": 0.9506172839506173,
+          "f1-score": 0.8850574712643678,
+          "support": 81.0
+        },
+        "Medium": {
+          "precision": 0.898989898989899,
+          "recall": 0.8599033816425121,
+          "f1-score": 0.8790123456790123,
+          "support": 207.0
+        },
+        "High": {
+          "precision": 0.9312169312169312,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9238845144356955,
+          "support": 192.0
+        },
+        "accuracy": 0.8979166666666667,
+        "macro avg": {
+          "precision": 0.886054606484714,
+          "recall": 0.9090624440865986,
+          "f1-score": 0.8959847771263586,
+          "support": 480.0
+        },
+        "weighted avg": {
+          "precision": 0.8998939083616503,
+          "recall": 0.8979166666666667,
+          "f1-score": 0.8979813281242144,
+          "support": 480.0
+        }
+      }
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.8729,
+      "precision_weighted": 0.8763,
+      "recall_weighted": 0.8729,
+      "f1_weighted": 0.8731,
+      "confusion_matrix": [
+        [
+          64,
+          17,
+          0
+        ],
+        [
+          5,
+          185,
+          17
+        ],
+        [
+          0,
+          22,
+          170
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "report": {
+        "Low": {
+          "precision": 0.927536231884058,
+          "recall": 0.7901234567901234,
+          "f1-score": 0.8533333333333334,
+          "support": 81.0
+        },
+        "Medium": {
+          "precision": 0.8258928571428571,
+          "recall": 0.893719806763285,
+          "f1-score": 0.8584686774941995,
+          "support": 207.0
+        },
+        "High": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8854166666666666,
+          "f1-score": 0.8970976253298153,
+          "support": 192.0
+        },
+        "accuracy": 0.8729166666666667,
+        "macro avg": {
+          "precision": 0.8875066660392746,
+          "recall": 0.856419976740025,
+          "f1-score": 0.8696332120524494,
+          "support": 480.0
+        },
+        "weighted avg": {
+          "precision": 0.8763243974096556,
+          "recall": 0.8729166666666667,
+          "f1-score": 0.8730536673012996,
+          "support": 480.0
+        }
+      }
+    }
+  ],
+  "anomaly_detector": {
+    "model": "Isolation Forest",
+    "accuracy": 0.9688,
+    "precision_anomaly": 0.8108,
+    "recall_anomaly": 0.7895,
+    "f1_anomaly": 0.8,
+    "contamination": 0.07
+  },
+  "feature_importances": [
+    {
+      "feature": "condition_score",
+      "importance": 0.1843
+    },
+    {
+      "feature": "strain_ratio",
+      "importance": 0.177
+    },
+    {
+      "feature": "moisture_ingress_indicator",
+      "importance": 0.1689
+    },
+    {
+      "feature": "corrosion_index",
+      "importance": 0.1266
+    },
+    {
+      "feature": "vibration_index",
+      "importance": 0.0747
+    },
+    {
+      "feature": "simulated_depth_m",
+      "importance": 0.0733
+    },
+    {
+      "feature": "simulated_pressure_mpa",
+      "importance": 0.0607
+    },
+    {
+      "feature": "days_since_inspection",
+      "importance": 0.0421
+    },
+    {
+      "feature": "thermal_delta_c",
+      "importance": 0.037
+    },
+    {
+      "feature": "component_category",
+      "importance": 0.0254
+    },
+    {
+      "feature": "material_category",
+      "importance": 0.0175
+    },
+    {
+      "feature": "prior_anomaly_count",
+      "importance": 0.0125
+    }
+  ]
+}
